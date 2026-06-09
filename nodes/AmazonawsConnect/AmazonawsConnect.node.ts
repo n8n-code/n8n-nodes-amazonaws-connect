@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsConnect implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-connect',
+		displayName: 'Amazonaws Connect',
 		name: 'N8nDevAmazonawsConnect',
 		icon: { light: 'file:./amazonaws-connect.png', dark: 'file:./amazonaws-connect.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Amazon Connect is a cloud-based contact center solution that you use to set up and manage a customer contact center and provide reliable customer engagement at any scale. Amazon Connect p..',
-		defaults: { name: 'amazonaws-connect' },
+		description: 'Amazon Connect is a cloud-based contact center for scalable customer engagement.',
+		defaults: { name: 'Amazonaws Connect' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

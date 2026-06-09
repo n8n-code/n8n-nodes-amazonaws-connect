@@ -8,7 +8,7 @@ import type {
 export class AmazonawsConnectApi implements ICredentialType {
 	name = 'N8nDevAmazonawsConnectApi';
 
-	displayName = 'amazonaws-connect API';
+	displayName = 'Amazonaws Connect API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsConnect/amazonaws-connect.png', dark: 'file:../nodes/AmazonawsConnect/amazonaws-connect.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsConnectApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://connect.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-connect API server',
+			description: 'The base URL of your Amazonaws Connect API server',
 		},
 		{
 			displayName: 'API Key',
